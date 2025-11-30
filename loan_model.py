@@ -4,7 +4,7 @@ def duyet_vay(thu_nhap, no_xau):
     # Quy tắc nghiệp vụ (đơn giản hóa)
     if no_xau == True:
         return "Tu choi (Co no xau)"
-    elif thu_nhap > 15000000:
+    elif thu_nhap > 10000000:
         return "Duyet vay (Thu nhap cao)"
     else:
         return "Can xem xet them (Thu nhap thap)"
